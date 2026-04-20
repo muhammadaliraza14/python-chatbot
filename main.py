@@ -1,7 +1,6 @@
 from intent import detect_intent
 from search import load_documents, search
 
-# load documents once at start
 documents = load_documents("documents")
 
 while True:

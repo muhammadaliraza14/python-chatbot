@@ -35,7 +35,6 @@ def search(query, documents):
         score = score_document(query_tokens, doc_tokens)
         results.append((filename, score))
 
-    # sort by score descending
     def get_second_item(x):
         return x[1]
 
